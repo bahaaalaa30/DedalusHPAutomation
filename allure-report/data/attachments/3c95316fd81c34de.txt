@@ -1,0 +1,17 @@
+🔎 Predetermination patient: عطيات ابراهيم ابراهيم سالم | A100040597 | BMS: 1731783365
+[LOGIN] username: P00250
+[LOGIN] password length: 6
+✅ Selected patient in practitioner page: عطيات ابراهيم ابراهيم سالم | A100040597
+Clicked Physician order form UHI successfully
+Successfully selected: Acute headache (MG31.1)
+Diagnosis details completed successfully
+Diagnosis recorded successfully
+CBC lab order selected successfully
+CBC lab order completed successfully
+CT of larynx radiology order selected
+Radiology facility selected: El Nasr Spl.HospitalForChildren-UAT
+CT of larynx radiology order completed successfully
+CLOPAM 2mg prescription selected
+CLOPAM 2mg prescription details saved successfully
+Predetermination orders screen closed
+Predetermination order submitted to payer

@@ -1,0 +1,37 @@
+🔎 Multi-orders Predetermination patient: نورهان خالد ابراهيم محمد عزام | A100054825 | BMS: 1731809727
+[LOGIN] username: P00250
+[LOGIN] password length: 6
+✅ Selected patient in practitioner page: نورهان خالد ابراهيم محمد عزام | A100054825
+Clicked Physician order form UHI successfully
+Successfully selected: Acute headache (MG31.1)
+Diagnosis details completed successfully
+Diagnosis recorded successfully
+Successfully selected: Acute ST elevation myocardial infarction (BA41.0)
+Additional diagnosis details completed successfully
+Acute ST elevation myocardial infarction diagnosis recorded successfully
+Successfully selected: Gastroparesis (DA41.00)
+Additional diagnosis details completed successfully
+Gastroparesis diagnosis recorded successfully
+CBC lab order selected successfully
+CBC lab order completed successfully
+Serum Albumin lab order selected successfully
+Serum Albumin lab order completed successfully
+Serum Creatinine lab order selected successfully
+Serum Creatinine lab order completed successfully
+CT of larynx radiology order selected
+Radiology facility selected: El Nasr Spl.HospitalForChildren-UAT
+CT of larynx radiology order completed successfully
+Chest x-ray. One view radiology order selected
+Radiology facility selected: El Arab Center - UAT
+Chest x-ray. One view radiology order recorded successfully
+CT Of Kidney radiology order selected
+Radiology facility selected: El Nasr Spl.HospitalForChildren-UAT
+CT Of Kidney radiology order recorded successfully
+CLOPAM 2mg prescription selected
+CLOPAM 2mg prescription details saved successfully
+PARACETAMOL 500MG TABLET ( PARACETAMOL ) prescription selected successfully
+PARACETAMOL 500MG prescription details saved successfully
+CLOPRAM 10 MG TABLETS ( METOCLOPRAMIDE ) prescription selected successfully
+CLOPRAM 10 MG TABLETS prescription details saved successfully
+Predetermination orders screen closed
+Predetermination order submitted to payer

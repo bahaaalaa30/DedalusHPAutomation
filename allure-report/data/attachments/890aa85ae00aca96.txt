@@ -1,0 +1,16 @@
+🔎 Multi-orders Predetermination patient: يوسف اكرامى ابراهيم يسن على | A100057408 | BMS: 1731784572
+[LOGIN] username: P00250
+[LOGIN] password length: 6
+✅ Selected patient in practitioner page: يوسف اكرامى ابراهيم يسن على | A100057408
+Clicked Physician order form UHI successfully
+Successfully selected: Acute headache (MG31.1)
+Diagnosis details completed successfully
+Diagnosis recorded successfully
+Successfully selected: Acute ST elevation myocardial infarction (BA41.0)
+Additional diagnosis details completed successfully
+Acute ST elevation myocardial infarction diagnosis recorded successfully
+Successfully selected: Gastroparesis (DA41.00)
+Additional diagnosis details completed successfully
+Gastroparesis diagnosis recorded successfully
+CBC lab order selected successfully
+CBC lab order completed successfully

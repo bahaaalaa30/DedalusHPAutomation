@@ -1,0 +1,5 @@
+🔎 Predetermination patient: ياسر محمد شكرى المنياوى | A100038154 | BMS: 1731787883
+[LOGIN] username: P00250
+[LOGIN] password length: 6
+✅ Selected patient in practitioner page: ياسر محمد شكرى المنياوى | A100038154
+Clicked Physician order form UHI successfully

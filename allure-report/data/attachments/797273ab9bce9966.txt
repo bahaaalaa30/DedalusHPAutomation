@@ -1,0 +1,6 @@
+[LOGIN] username: genb6
+[LOGIN] password length: 6
+[LOGIN] button disabled: false
+[LOGIN] username outerHTML: <input _ngcontent-c4="" autofocus="" formcontrolname="userid" id="user-id" required="" placeholder="User ID" class="ng-dirty ng-valid ng-touched">
+[LOGIN] password outerHTML: <input _ngcontent-c4="" autocomplete="new-password" autofocus="" formcontrolname="hispassword" id="his-password" required="" placeholder="Password" type="password" class="ng-touched ng-dirty ng-valid">
+[LOGIN] button outerHTML: <button _ngcontent-c4="" class="btn btn-block login-button" type="button">Sign in</button>

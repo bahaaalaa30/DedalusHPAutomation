@@ -1,0 +1,15 @@
+🔎 Predetermination patient: بثينه على سويلم موسى | A100068481 | BMS: 1731797061
+[LOGIN] username: P00250
+[LOGIN] password length: 6
+[LOGIN] button disabled: false
+[LOGIN] username outerHTML: <input _ngcontent-c4="" autofocus="" formcontrolname="userid" id="user-id" required="" placeholder="User ID" class="ng-dirty ng-valid ng-touched">
+[LOGIN] password outerHTML: <input _ngcontent-c4="" autocomplete="new-password" autofocus="" formcontrolname="hispassword" id="his-password" required="" placeholder="Password" type="password" class="ng-touched ng-dirty ng-valid">
+[LOGIN] button outerHTML: <button _ngcontent-c4="" class="btn btn-block login-button" type="button">Sign in</button>
+✅ Selected patient in practitioner page: بثينه على سويلم موسى | A100068481
+Clicked Physician order form UHI successfully
+Successfully selected: Acute headache (MG31.1)
+Diagnosis details completed successfully
+Diagnosis recorded successfully
+CBC lab order selected successfully
+CBC lab order completed successfully
+CT of larynx radiology order selected
