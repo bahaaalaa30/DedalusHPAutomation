@@ -83,7 +83,7 @@ export class PractitionerPage {
     const nameMatchingRows: Locator[] = [];
     const rowCount = await patientRows.count();
     const normalizeText = (value: string): string =>
-      value.replace(/\\s+/g, ' ').trim();
+      value.replace(/\s+/g, ' ').trim();
 
     for (let i = 0; i < rowCount; i++) {
       const row = patientRows.nth(i);
