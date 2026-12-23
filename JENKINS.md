@@ -1,14 +1,19 @@
-# Jenkins CI setup
+# Jenkins CI setup (Windows)
 
-## Jenkins agent prerequisites
+## Local Windows Jenkins prerequisites
 
-- A Linux agent with the label `linux`.
-- Node.js 20 or newer and npm.
+This repository's Jenkinsfile uses `agent any` and Windows `bat` steps, so it can run on the built-in node of a Jenkins installation running directly on Windows.
+
+Install and make available to the Windows account running the Jenkins agent/service:
+
+- Node.js 20 or newer (npm is included with Node.js).
 - Java 11 or newer (required by the Allure CLI used by `scripts/run-suite.js`).
-- The Linux system libraries required by Chromium. Install them on the agent before the first build if they are not already present.
-- Network access from the agent to the application/API environments used by the tests, including the configured payer and HealthPlug endpoints.
+- Git for Windows, available on PATH.
+- Network access to GitHub and the application/API environments used by the tests, including the configured payer and HealthPlug endpoints.
 
-The pipeline installs the Chromium browser with `npx playwright install chromium`. It does not install operating-system packages, so the agent image must already contain Chromium's required system dependencies.
+The pipeline installs the Playwright Chromium browser using `npx playwright install chromium`. If the Jenkins service runs under a different Windows account from your interactive login, browser downloads and caches are account-specific. The pipeline installs Chromium in the service account's context.
+
+After installing or changing PATH tools, restart the Jenkins Windows service so it receives the updated environment. Verify Node.js, npm, Java, and Git are available to that service account.
 
 ## Jenkins credentials
 
@@ -21,7 +26,7 @@ Create the following Jenkins credentials as **Secret text**. The credential IDs 
 | `dedalus-cmo-password` | `CMO_PASSWORD` | CMO login password |
 | `dedalus-al-arab-doctor-password` | `AL_ARAB_DOCTOR_PASSWORD` | Al Arab practitioner password |
 
-Do not commit real credentials or tokens to Git. The API app token is read from `HP_APP_TOKEN` and is no longer embedded in the source code.
+Do not commit real credentials or tokens to Git. The API app token is read from `HP_APP_TOKEN` and is no longer embedded in the source code. Rotate the previously hardcoded token because removing it from the current source does not remove it from Git history.
 
 If the environment uses different endpoints or usernames, configure these as Jenkins environment variables (or update the non-secret defaults in `src/config/config.ts`):
 
@@ -48,4 +53,4 @@ If the environment uses different endpoints or usernames, configure these as Jen
 - Generates suite-specific Allure results/reports through the existing `scripts/run-suite.js` runner.
 - Archives Allure, Playwright, and test-result artifacts even when a test stage fails.
 
-The Jenkins job can only execute the tests successfully when the agent has network access to the target test environment and the credentials above have been configured.
+The Jenkins job can only execute the tests successfully when the Windows agent has network access to the target test environment and the credentials above have been configured.
