@@ -8,6 +8,7 @@
     "test:suite": "node scripts/run-suite.js",
     "test:suite:headed": "node scripts/run-suite.js --headed",
     "typecheck": "tsc --noEmit",
+    "test:chrome": "playwright test src/tests/normalcases/EligibiltyCheck/PayerIntegrationFullWorkFlow.spec.ts --headed --workers=1",
     "report": "allure generate allure-results/normal-cases --clean -o allure-report/normal-cases",
     "report:open": "allure open allure-report/normal-cases",
     "test:suite:normal": "node scripts/run-suite.js --suite=normal-cases",
