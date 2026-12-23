@@ -1,5 +1,6 @@
 pipeline {
-    agent { label 'linux' }
+    // Run on the built-in/local Windows agent (or any available agent).
+    agent any
 
     options {
         timestamps()
@@ -22,31 +23,33 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
+        stage('Checkout and tool versions') {
             steps {
                 checkout scm
-                sh '''
-                    set -eu
-                    echo "Node: $(node --version)"
-                    echo "npm: $(npm --version)"
+                bat '''
+                    @echo off
+                    node --version
+                    npm --version
                     node -e "if (Number(process.versions.node.split('.')[0]) < 20) { console.error('Node.js 20 or newer is required'); process.exit(1); }"
                 '''
             }
         }
 
-        stage('Install dependencies') {
+        stage('Install dependencies and Chromium') {
             steps {
-                sh '''
-                    set -eu
-                    npm ci
-                    npx playwright install chromium
+                bat '''
+                    @echo off
+                    call npm ci
+                    if errorlevel 1 exit /b %ERRORLEVEL%
+                    call npx playwright install chromium
+                    if errorlevel 1 exit /b %ERRORLEVEL%
                 '''
             }
         }
 
         stage('TypeScript validation') {
             steps {
-                sh 'npm run typecheck'
+                bat 'call npm run typecheck'
             }
         }
 
@@ -60,16 +63,16 @@ pipeline {
                 ]) {
                     script {
                         if (params.TEST_SUITE == 'payer-integration') {
-                            sh 'npm run test:suite:payer'
+                            bat 'call npm run test:suite:payer'
                         } else if (params.TEST_SUITE == 'normal-cases') {
-                            sh 'npm run test:suite:normal'
+                            bat 'call npm run test:suite:normal'
                         } else {
-                            int normalStatus = sh(
-                                script: 'npm run test:suite:normal',
+                            int normalStatus = bat(
+                                script: 'call npm run test:suite:normal',
                                 returnStatus: true
                             )
-                            int payerStatus = sh(
-                                script: 'npm run test:suite:payer',
+                            int payerStatus = bat(
+                                script: 'call npm run test:suite:payer',
                                 returnStatus: true
                             )
                             if (normalStatus != 0 || payerStatus != 0) {
